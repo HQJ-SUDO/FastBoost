@@ -1,0 +1,19 @@
+# 编译产物
+发布/
+_build/
+bin/
+obj/
+*.exe
+*.pdb
+*.csv
+
+# 第三方二进制（请自行从 PresentMon 发布页下载）
+tools/*.exe
+
+# 本地规则
+rules.json
+
+# 系统垃圾
+Thumbs.db
+desktop.ini
+*.log
